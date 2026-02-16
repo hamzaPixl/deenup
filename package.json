@@ -1,0 +1,19 @@
+{
+  "name": "deenup",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "backend"
+  ],
+  "scripts": {
+    "db:migrate": "supabase db push",
+    "db:reset": "supabase db reset",
+    "db:diff": "supabase db diff",
+    "seed:questions": "node backend/src/seeds/run.js"
+  },
+  "devDependencies": {
+    "supabase": "^2.76.8",
+    "vitest": "^4.0.18"
+  }
+}
